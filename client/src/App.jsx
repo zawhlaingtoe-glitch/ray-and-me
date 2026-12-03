@@ -1,4 +1,3 @@
-cat << 'EOF' > ~/Desktop/rayy-and-me/client/src/App.jsx
 import React, { useState, useEffect, useRef } from 'react';
 import { io } from 'socket.io-client';
 import axios from 'axios';
