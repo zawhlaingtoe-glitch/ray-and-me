@@ -1,3 +1,8 @@
+const API_URL = 'https://ray-and-me.onrender.com'; // သင့် Backend URL အစစ်ကို ဒီမှာထည့်ပါ (နောက်ဆုံးမှာ / မပါစေရပါ)
+const CLOUD_NAME = 'igyaokeb';
+const UPLOAD_PRESET = 'mon0tgkh';
+
+
 import React, { useState, useEffect, useRef } from 'react';
 import { io } from 'socket.io-client';
 import axios from 'axios';
@@ -18,9 +23,7 @@ import {
   BellRing
 } from 'lucide-react';
 
-const API_URL = import.meta.env.VITE_API_URL;
-const CLOUD_NAME = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME;
-const UPLOAD_PRESET = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET;
+
 
 const socket = io(API_URL);
 
