@@ -1,0 +1,13 @@
+{
+    "short_name": "Zaw & Rayy",
+    "name": "Zaw & Rayy — Our Sky Vault",
+    "icons": [{
+        "src": "https://cdn-icons-png.flaticon.com/512/833/833472.png",
+        "type": "image/png",
+        "sizes": "512x512"
+    }],
+    "start_url": "/",
+    "background_color": "#E6F3FF",
+    "theme_color": "#73B5F6",
+    "display": "standalone"
+}
