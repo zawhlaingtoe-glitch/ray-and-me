@@ -20,7 +20,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 
-const API_URL = import.meta.env.VITE_API_URL || 'https://rayy-and-me-api.onrender.com';
+const API_URL = import.meta.env.VITE_API_URL || 'https://ray-and-me.onrender.com/';
 const CLOUD_NAME = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'igyaokeb';
 const UPLOAD_PRESET = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET || 'mon0tgkh';
 
